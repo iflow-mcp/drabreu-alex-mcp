@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "alex-mcp"
+name = "iflow-mcp_drabreu_alex-mcp"
 version = "4.8.2"
 description = "MCP server for OpenAlex academic research API"
 authors = [{name = "Jorge Abreu Vicente", email = "jorge.abreu@embo.org"}]
